@@ -4,9 +4,7 @@
 
 # NotionNext
 
-用 Notion 搭建自己的独立站
-
-继续在 Notion 写作，一键发布为博客、作品集、知识库、导航站或产品官网。
+在 Notion 写文章、分栏目、排菜单，用 NotionNext 发布网站。
 
 <p>
   <a href="https://preview.tangly1024.com/">在线预览</a>
@@ -45,9 +43,9 @@
 
 ## NotionNext 是什么？
 
-NotionNext 是一个基于 **Next.js + Notion API** 的开源站点系统。你继续用 Notion 管理文章、分类、标签、菜单和页面，NotionNext 负责把这些内容发布成可访问、可搜索、可运营的独立网站。
+NotionNext 通过 Notion API 读取页面和数据库，用 Next.js 生成网站。要改一篇文章，回 Notion 编辑。要调整网站布局，先换主题，或者修改仓库里的主题代码。
 
-它适合想长期沉淀内容的人：内容创作者、独立开发者、设计师、摄影师、课程作者、开源项目维护者，以及需要快速搭建产品官网或知识库的小团队。
+本仓库从 [NotionNext](https://github.com/notionnext-org/NotionNext) 派生。第一次部署前，先确认准备公开的页面和菜单，避免把示例内容发布到自己的域名。
 
 ## 你可以用它做什么？
 
@@ -61,23 +59,18 @@ NotionNext 是一个基于 **Next.js + Notion API** 的开源站点系统。你�
 
 ## 为什么选择 NotionNext？
 
-- **不换写作工具**：文章、分类、标签、封面、菜单仍在 Notion 中维护。
-- **上线路径短**：复制 Notion 模板、Fork 仓库、连接 Vercel，即可部署。
-- **主题选择多**：内置 26 个主题，覆盖博客、文档、作品集、官网、相册、导航站等场景。
-- **适合长期运营**：支持独立域名、SEO、Sitemap、RSS、评论、统计、搜索、广告和邮件订阅。
-- **开源可控**：源码、配置和主题都在自己的仓库里，后续可以继续二次开发。
-- **数据链路清晰**：Notion 负责内容沉淀，站点负责展示和分发，后续可迁移到 Markdown 或其他系统。
+文章、分类、标签、封面和菜单都留在 Notion。网站的源码、配置和主题由你自己的仓库管理。你可以先用内置主题发布，之后再接入独立域名、搜索、RSS、站点地图、评论或统计。
 
-## 20 分钟部署路线
+## 用 Vercel 部署
 
 1. 打开 [主题预览站](https://preview.tangly1024.com/) 看最终效果。
 2. 复制 NotionNext 官方 Notion 模板。
 3. Fork 本仓库到自己的 GitHub 账号。
-4. 使用 [Vercel 部署 NotionNext](https://notionnext.tangly1024.com/user-guide/deploy-vercel)。
-5. 在环境变量中填写 Notion 页面 ID 等配置。
+4. 按 [Vercel 部署指南](https://notionnext.tangly1024.com/user-guide/deploy-vercel) 导入仓库。
+5. 把复制后的页面 ID 填进环境变量 `NOTION_PAGE_ID`，核对其余配置后再部署。
 6. 部署成功后，按场景选择主题并补齐域名、评论、统计、搜索等功能。
 
-新手建议直接从文档站的 [从这里开始](https://notionnext.tangly1024.com/user-guide/start-here) 阅读。
+如果首页仍显示模板文章，先核对页面 ID 和 Notion 的分享设置。具体步骤见[入门指南](https://notionnext.tangly1024.com/user-guide/start-here)。
 
 ## 主题与预览
 
@@ -112,7 +105,7 @@ yarn
 yarn dev
 ```
 
-常用命令：
+开发和构建可以用下面这些命令。
 
 | 命令 | 用途 |
 | --- | --- |

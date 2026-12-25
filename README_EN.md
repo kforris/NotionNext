@@ -4,9 +4,7 @@
 
 # NotionNext
 
-Build an independent website from Notion.
-
-Keep writing in Notion, and publish your content as a blog, portfolio, knowledge base, directory, or product website.
+Write posts and organize menus in Notion. Publish them as a website with NotionNext.
 
 <p>
   <a href="https://preview.tangly1024.com/">Live Preview</a>
@@ -45,9 +43,9 @@ Keep writing in Notion, and publish your content as a blog, portfolio, knowledge
 
 ## What Is NotionNext?
 
-NotionNext is an open-source website system built with **Next.js + Notion API**. You keep managing posts, categories, tags, menus, and pages in Notion. NotionNext turns that content into an independent website that can be visited, searched, customized, and operated over the long term.
+NotionNext reads pages and databases through the Notion API and renders them with Next.js. To edit a post, open it in Notion. To change the layout, switch themes or edit the theme files in this repository.
 
-It is useful for creators, indie hackers, designers, photographers, course authors, open-source maintainers, and small teams that want a fast website for content, docs, portfolios, or product pages.
+This is a fork of [NotionNext](https://github.com/notionnext-org/NotionNext). Check which pages and menus you intend to publish before connecting your domain.
 
 ## What Can You Build?
 
@@ -61,23 +59,18 @@ It is useful for creators, indie hackers, designers, photographers, course autho
 
 ## Why NotionNext?
 
-- **Keep using Notion**: posts, categories, tags, covers, menus, and pages stay in Notion.
-- **Short path to launch**: duplicate the Notion template, fork the repository, connect Vercel, and deploy.
-- **Many built-in themes**: 26 themes for blogs, docs, portfolios, product sites, galleries, and directories.
-- **Built for long-term operation**: custom domains, SEO, Sitemap, RSS, comments, analytics, search, ads, and email subscription.
-- **Open-source and controllable**: source code, configuration, and themes live in your own repository.
-- **Clear data path**: Notion stores the content, the website handles publishing, and future migration remains possible.
+Posts, categories, tags, covers and menus stay in Notion. You keep the code, configuration and themes in your repository. Start with a built-in theme and add a custom domain, search, RSS, a sitemap, comments or analytics as you need them.
 
-## 20-Minute Deployment Path
+## Deploy with Vercel
 
 1. Open the [theme preview site](https://preview.tangly1024.com/) and choose the site style you want.
 2. Duplicate the official NotionNext Notion template.
 3. Fork this repository to your GitHub account.
-4. Deploy with [Vercel](https://notionnext.tangly1024.com/user-guide/deploy-vercel).
-5. Set `NOTION_PAGE_ID` and other required environment variables.
+4. Import the repository into [Vercel](https://notionnext.tangly1024.com/user-guide/deploy-vercel).
+5. Set `NOTION_PAGE_ID` to the ID of your copy of the page. Review the remaining environment variables and deploy.
 6. After launch, configure your theme, domain, comments, analytics, and search as needed.
 
-New users should start with the [Get Started guide](https://notionnext.tangly1024.com/user-guide/start-here).
+If you still see template posts, check the page ID and the sharing settings in Notion. See the [Get Started guide](https://notionnext.tangly1024.com/user-guide/start-here).
 
 ## Themes
 
@@ -105,7 +98,7 @@ yarn
 yarn dev
 ```
 
-Common commands:
+Use these commands for development and builds.
 
 | Command | Purpose |
 | --- | --- |
